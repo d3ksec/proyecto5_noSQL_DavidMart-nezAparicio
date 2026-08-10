@@ -1,4 +1,4 @@
-# API Rest - Proyecto Express y MongoDB
+# Proyecto 5: noSQL
 
 Este repositorio contiene la entrega del CRUD de películas desarrollado con Node.js, Express y MongoDB.
 
